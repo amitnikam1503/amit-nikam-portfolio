@@ -1,67 +1,73 @@
 # 👋 Hi, I'm Amit Nikam
 
-🚀 **Data Engineer | Big Data | PySpark | Databricks | AWS**  
+🚀 **Data Engineer | PySpark | Databricks | AWS**  
 📍 Mumbai, India  
 
-I am a Data Engineer with 4 years of experience building scalable data pipelines and processing large datasets using modern big data technologies. I specialize in designing efficient data architectures and optimizing data workflows for performance and reliability.
+I’m a Data Engineer with 4 years of experience building scalable data pipelines and processing large datasets using modern big data technologies. I focus on designing efficient data architectures and delivering high-performance data solutions.
 
 ---
 
 ## 💼 What I Do
 
-- 🔹 Build scalable ETL/ELT pipelines  
-- 🔹 Process large datasets using PySpark & Apache Spark  
-- 🔹 Design data architectures (Bronze–Silver–Gold)  
-- 🔹 Optimize data pipelines for performance  
-- 🔹 Integrate data from APIs, databases, and cloud platforms  
+- Build scalable ETL/ELT pipelines  
+- Process large datasets using PySpark & Spark  
+- Design data lake architectures (Bronze–Silver–Gold)  
+- Optimize performance of data workflows  
+- Integrate data from APIs, databases, and cloud systems  
 
 ---
 
-## 🛠️ Skills & Technologies
+## 🛠️ Tech Stack
 
-### 💻 Languages
-- Python  
-- SQL  
-- Bash  
-
-### ⚡ Big Data
-- PySpark  
-- Apache Spark  
-- Hadoop  
-- Hive  
-
-### ☁️ Cloud & Platforms
-- AWS (S3, Glue, Lambda, Athena)  
-- Databricks  
-
-### 🗄️ Databases
-- MySQL  
-- MongoDB  
-- ClickHouse  
-- Delta Lake  
-
-### 🧠 Concepts
-- ETL / ELT Pipelines  
-- Data Modeling  
-- Slowly Changing Dimensions (SCD)  
-- Performance Optimization  
+**Languages:** Python, SQL, Bash  
+**Big Data:** PySpark, Apache Spark, Hadoop, Hive  
+**Cloud:** AWS (S3, Glue, Lambda, Athena), Databricks  
+**Databases:** MySQL, MongoDB, ClickHouse, Delta Lake  
+**Concepts:** ETL/ELT, Data Modeling, SCD, Optimization  
 
 ---
 
 ## 📂 Featured Projects
 
-> 🚧 *Projects coming soon — actively building and uploading...*
+### 🔹 QuickBooks Data Pipeline (End-to-End ETL)
+**Tech:** PySpark, Databricks, AWS  
 
-- 🔹 End-to-End ETL Pipeline using PySpark & AWS  
-- 🔹 Data Lake Architecture with Bronze-Silver-Gold layers  
-- 🔹 Real-time Data Processing Pipeline  
-- 🔹 API to Data Warehouse Integration  
+- Built an end-to-end data pipeline to ingest and process QuickBooks data  
+- Extracted data from source and stored in **Bronze layer**  
+- Cleaned and transformed data into **Silver layer**  
+- Created business-level aggregations in **Gold layer**  
+- Designed reusable PySpark functions for scalable processing  
+
+📁 Files:
+- `quickbooks_all_functions.ipynb`
+- `quickbooks_bronze_to_silver_functions.ipynb`
+- `quickbooks_silver_to_gold_functions.ipynb`
 
 ---
 
-## 📈 GitHub Stats
+### 🔹 Data Lake Architecture (Bronze–Silver–Gold)
 
-![Amit's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
+- Implemented Medallion Architecture using PySpark  
+- Handled raw, cleaned, and aggregated datasets  
+- Ensured data quality and consistency across layers  
+- Optimized transformations for large-scale data  
+
+---
+
+### 🔹 PySpark Transformation Framework
+
+- Built reusable transformation functions  
+- Applied joins, aggregations, and filtering logic  
+- Improved performance using Spark optimizations  
+
+---
+
+## 📈 Key Highlights
+
+- ✔ Designed scalable ETL pipelines for large datasets  
+- ✔ Experience with real-world data workflows  
+- ✔ Strong understanding of data architecture patterns  
+- ✔ Hands-on with cloud-based data engineering  
 
 ---
 
@@ -75,10 +81,8 @@ I am a Data Engineer with 4 years of experience building scalable data pipelines
 
 ## ⭐ About This Repository
 
-This repository showcases my work, projects, and hands-on experience in Data Engineering, Big Data processing, and Cloud technologies.
-
-If you're a recruiter or hiring manager, feel free to explore my projects and reach out!
+This repository showcases my hands-on projects in Data Engineering, including real-world ETL pipelines, big data processing, and cloud-based architectures.
 
 ---
 
-⭐ **If you find my work interesting, consider giving a star!**
+⭐ If you find my work interesting, feel free to connect or reach out!
